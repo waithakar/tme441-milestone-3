@@ -1,6 +1,6 @@
-# Team [YOUR TEAM NAME] 🤖
+# Team 2 🤖
 
-**Course:** TME 441 | **Milestone 3:** Object manipulation
+Course: TME 441 | Milestone 3: Object manipulation
 
 ## Who we are
 
