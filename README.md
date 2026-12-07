@@ -46,7 +46,7 @@ We also added a regulated 5V supply on the breadboard so the motors don't fry th
 ## Building and testing it
 
 ### 1. Regulated 5V supply
-Build the circuit. Check it with a multimeter and make sure it reads a stable 5V before connecting anything else.
+Build the circuit iaw with each datasheet. Check it with a multimeter and make sure it reads a stable 5V before connecting anything else.
 
 ### 2. Stepper motor
 1. Mount the driver board on the robot with nylon standoffs and M3 hardware (one peg is fine but we used 2).
