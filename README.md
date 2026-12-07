@@ -11,7 +11,7 @@ Course: TME 441 | Milestone 3: Object manipulation
 
 ## What we built
 
-Our robot can pick up and move a 3-inch cardboard cube. A stepper motor uses a string and spool to lower and raise the lift, a servo opens and closes the gripper, and the ultrasonic sensor tells the robot when the cube is close enough to grab.
+Our robot can pick up and move a 3-inch cardboard cube. A stepper motor uses a string and spool to lower and raise the lift, a servo opens and closes the gripper, and the ultrasonic sensor tells the robot when the cube is close enough to grab. We also use a switch to determine the required lift height and to actuate the servo to close the arms. 
 
 We also added a regulated 5V supply on the breadboard so the motors don't fry the Arduino.
 
