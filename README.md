@@ -63,6 +63,9 @@ Build the circuit iaw with each datasheet. Check it with a multimeter and make s
 1. Connect 5V to the Arduino's 5V, and TRIG and ECHO to two digital pins.
 2. Update `TRIG` and `ECHO` in the sketch.
 3. Put something in front of the robot and uncomment `testRangeSensor();`.
+## Mechanical Design and Calculations
+
+The structural analysis, stepper motor torque calculations, and servo gripping force calculations are documented in [Mechanical Calculations](MECHANICAL_CALCULATIONS.md).
 
 ## Datasheets and links used
 
