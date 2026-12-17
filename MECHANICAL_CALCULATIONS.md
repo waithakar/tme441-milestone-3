@@ -89,15 +89,7 @@ The spool is driven by the 5 V 28BYJ-48 geared stepper motor through the ULN2003
 
 ### Free-body model
 
-```text
-                  Driven spool
-             O================O
-             |                |
-            T1               T2
-             ↑                ↑
-             +---- carriage ---+
-                      ↓ W
-```
+![Spool free-body diagram](images/spool_diagram.png)
 
 With vertical strings and equal loading at constant lifting speed:
 
@@ -237,12 +229,7 @@ $$
 
 The CAD-derived central section gives the same result (955.74 mm⁴). As a simplified screening model, use the entire 146 mm overall length as an effective simply supported span, and place the entire upper load at its midpoint. This is not the actual frame load arrangement; the motor and shaft apply loads near the ends and local sections differ near attachments.
 
-```text
-               ↓ P = 2.467 N
-    A  ▲──────────┼──────────▲  B
-       ↑ RA      L/2         ↑ RB
-       |<------ 146 mm ------>|
-```
+![Crossbar loading diagram](images/crossbar_diagram.png)
 
 $$
 M_{\max}=\frac{PL}{4}=\frac{2.467(146)}{4}=90.05\ \mathrm{N\,mm}
@@ -333,12 +320,7 @@ $$
 
 The pitch radius is inferred from the standard gear geometry, not a directly dimensioned pitch circle. The following model assumes opposing racks share the pinion torque equally and each jaw contacts the cube.
 
-```text
-              friction ↑       ↑ friction
-        left jaw  N → [ cube ] ← N  right jaw
-                           ↓ Wp
-              pinion drives both racks
-```
+![Gripper contact diagram](images/gripper_diagram.png)
 
 ### 5.1 Minimum normal force to prevent slipping
 
